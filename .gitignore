@@ -1,0 +1,48 @@
+# Unreal Engine generated folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Compiled assets cache
+*.vc.db
+*.opensdf
+*.sdf
+*.sln
+*.suo
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+
+# Xcode
+*.xcworkspace
+*.xcodeproj
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Packaging output
+Packages/
+Releases/
+ArchivedBuilds/
+
+# Config overrides (keep DefaultEngine.ini, DefaultGame.ini, etc. — ignore local overrides)
+Saved/Config/
+
+# Crash reports
+Saved/Crashes/
+
+# Log files
+Saved/Logs/
+
+# Shader cache
+Saved/ShaderDebugInfo/
+
+# Asset registry binary (regenerated on load)
+AssetRegistry.bin
